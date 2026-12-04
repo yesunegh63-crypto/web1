@@ -1,0 +1,428 @@
+
+/* =========================================
+   1. GLOBAL SETTINGS
+========================================= */
+
+* {
+    margin: 0;                  /* Remove default margin */
+    padding: 0;                 /* Remove default padding */
+    box-sizing: border-box;     /* Include padding and border in width */
+}
+
+html {
+    font-size: 16px;            /* Default font size */
+    scroll-behavior: smooth;    /* Smooth section scrolling */
+}
+
+body {
+    min-height: 100vh;          /* Full screen height */
+    background: #050505;        /* Dark background */
+    color: #ffffff;             /* White text */
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;            /* Space between text lines */
+    overflow-x: hidden;         /* Prevent horizontal scrolling */
+}
+
+
+/* =========================================
+   2. HEADER
+========================================= */
+
+header {
+    width: 100%;
+    min-height: 75px;
+
+    display: flex;              /* Arrange logo and nav in a row */
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 8%;
+
+    background: #0a0a0a;
+
+    position: fixed;            /* Keep header at the top */
+    top: 0;
+    left: 0;
+    z-index: 1000;              /* Keep header above other content */
+
+    border-bottom: 1px solid #222222;
+}
+
+
+/* =========================================
+   3. LOGO
+========================================= */
+
+.logo {
+    color: #00ff66;
+    font-size: 1.8rem;
+    font-weight: 800;
+
+    text-decoration: none;      /* Remove underline */
+}
+
+
+/* =========================================
+   4. NAVIGATION
+========================================= */
+
+nav {
+    display: flex;              /* Arrange links horizontally */
+    align-items: center;
+    gap: 30px;                  /* Space between links */
+}
+
+nav a {
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 500;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;      /* Smooth hover effect */
+}
+
+nav a:hover {
+    color: #00ff66;             /* Green when hovering */
+}
+
+
+/* =========================================
+   5. MAIN CONTENT
+========================================= */
+
+main {
+    width: 100%;
+}
+
+section {
+    min-height: 80vh;
+
+    padding: 100px 8%;
+
+    scroll-margin-top: 75px;    /* Space below fixed header */
+}
+
+
+/* =========================================
+   6. HOME SECTION
+========================================= */
+
+#home {
+    min-height: 100vh;
+
+    display: flex;              /* Arrange content in a row */
+    flex-direction: column;     /* Stack content vertically */
+    justify-content: center;    /* Center vertically */
+    align-items: center;       /* Center horizontally */
+
+    text-align: center;
+
+    padding-top: 120px;
+
+    background: linear-gradient(
+        135deg,
+        #050505,
+        #111111
+    );
+}
+
+
+/* =========================================
+   7. HOME HEADING
+========================================= */
+
+#home h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.2;
+
+    margin-bottom: 15px;
+}
+
+#home p {
+    color: #aaaaaa;
+    font-size: 1.3rem;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   8. PROFILE IMAGE
+========================================= */
+
+#home img {
+    width: 250px;
+    height: 250px;
+
+    object-fit: cover;          /* Prevent image distortion */
+
+    border-radius: 50%;         /* Make image circular */
+
+    border: 3px solid #00ff66;
+
+    box-shadow: 0 0 30px rgba(0, 255, 102, 0.2);
+
+    transition: 0.3s ease;
+}
+
+#home img:hover {
+    transform: scale(1.05);     /* Slightly enlarge image */
+}
+
+
+/* =========================================
+   9. ABOUT SECTION
+========================================= */
+
+#about {
+    background: #101010;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+#about h2 {
+    color: #00ff66;
+    font-size: 2.5rem;
+
+    margin-bottom: 20px;
+}
+
+#about p {
+    max-width: 650px;
+    color: #aaaaaa;
+    font-size: 1.1rem;
+}
+
+
+/* =========================================
+   10. SKILLS SECTION
+========================================= */
+
+#skills {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+#skills h2 {
+    color: #00ff66;
+    font-size: 2.5rem;
+
+    margin-bottom: 30px;
+}
+
+#skills ul {
+    display: flex;
+    flex-wrap: wrap;            /* Allow items to move to next row */
+    justify-content: center;
+
+    gap: 20px;
+
+    list-style: none;           /* Remove bullet points */
+}
+
+#skills li {
+    padding: 15px 30px;
+
+    background: #151515;
+
+    border: 1px solid #292929;
+    border-radius: 10px;
+
+    color: #ffffff;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+#skills li:hover {
+    color: #00ff66;
+    border-color: #00ff66;
+
+    transform: translateY(-5px);
+}
+
+
+/* =========================================
+   11. CONTACT SECTION
+========================================= */
+
+#contact {
+    min-height: 60vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    background: #101010;
+}
+
+#contact h2 {
+    color: #00ff66;
+    font-size: 2.5rem;
+
+    margin-bottom: 25px;
+}
+
+#contact a {
+    display: inline-block;
+
+    padding: 12px 30px;
+
+    background: #00ff66;
+    color: #000000;
+
+    border-radius: 8px;
+
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+#contact a:hover {
+    background: transparent;
+    color: #00ff66;
+
+    border: 1px solid #00ff66;
+
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   12. FOOTER
+========================================= */
+
+footer {
+    padding: 25px 8%;
+
+    background: #050505;
+
+    border-top: 1px solid #222222;
+
+    text-align: center;
+}
+
+footer p {
+    color: #888888;
+    font-size: 0.9rem;
+}
+
+
+/* =========================================
+   13. RESPONSIVE DESIGN - TABLET
+========================================= */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+    }
+
+    section {
+        padding: 90px 5%;
+    }
+
+    #home img {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+
+/* =========================================
+   14. RESPONSIVE DESIGN - MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    header {
+        flex-direction: column; /* Stack logo and nav */
+        gap: 15px;
+
+        padding: 12px 5%;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 0.85rem;
+    }
+
+    #home h1 {
+        font-size: 2.3rem;
+    }
+
+    #home p {
+        font-size: 1rem;
+    }
+
+    #home img {
+        width: 180px;
+        height: 180px;
+    }
+
+    #about h2,
+    #skills h2,
+    #contact h2 {
+        font-size: 2rem;
+    }
+
+    #skills ul {
+        gap: 12px;
+    }
+
+    #skills li {
+        padding: 12px 20px;
+    }
+}
+
+
+/* =========================================
+   15. ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}
